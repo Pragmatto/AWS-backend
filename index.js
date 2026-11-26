@@ -357,6 +357,16 @@ app.post("/api/posts", async (req, res) => {
   }
 });
 
+// ✅ New: Simple health/message endpoint for the "Say Hello" button.
+// Added separately so none of the existing endpoints are changed.
+app.get("/api/say-hello", (req, res) => {
+  console.log("[GET /api/say-hello] Requested by frontend");
+  res.status(200).json({
+    success: true,
+    message: "Hii I am Backend I am Running IN aws EC2 instance",
+  });
+});
+
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
 });
