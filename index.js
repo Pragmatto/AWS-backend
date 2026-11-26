@@ -363,7 +363,7 @@ app.get("/api/say-hello", (req, res) => {
   console.log("[GET /api/say-hello] Requested by frontend");
   res.status(200).json({
     success: true,
-    message: "Hii I am Backend I am Running IN aws EC2 instance",
+    message: "Hii I am Charan-Backend I am Running IN aws EC2 instance",
   });
 });
 
